@@ -8,6 +8,7 @@ export default function LoginPage({ dashboardType = 'patient' }) {
   const [name, setName] = useState('')
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
+  const [userType, setUserType] = useState('admin')
   const [error, setError] = useState('')
   const [success, setSuccess] = useState('')
   const [loading, setLoading] = useState(false)
@@ -34,11 +35,13 @@ export default function LoginPage({ dashboardType = 'patient' }) {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ 
-          phone: phone || email,
-          name,
-          email,
-          password
-        })
+            phone: phone || email,
+            name,
+            email,
+            password,
+            userType: dashboardType === 'clinic' ? userType : undefined,
+            role: dashboardType
+          })
       })
 
       const data = await res.json()
@@ -169,6 +172,20 @@ export default function LoginPage({ dashboardType = 'patient' }) {
                   disabled={loading}
                   className="form-input"
                 />
+              </div>
+            )}
+
+            {dashboardType === 'clinic' && (
+              <div className="form-group">
+                <label htmlFor="userType">User type</label>
+                <select id="userType" value={userType} onChange={(e) => setUserType(e.target.value)} className="form-input" disabled={loading}>
+                  <option value="admin">Clinic Admin</option>
+                  <option value="staff">Staff / Reception</option>
+                  <option value="doctor">Doctor</option>
+                  <option value="pharmacist">Pharmacist</option>
+                  <option value="labtech">Lab Technician</option>
+                </select>
+                <small className="form-hint">Select the role you are signing in as</small>
               </div>
             )}
 
