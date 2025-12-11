@@ -1,0 +1,139 @@
+/* ---------------------------------------------------
+   GLOBAL HEALTH PLATFORM THEME
+--------------------------------------------------- */
+
+/* Soft background gradient */
+.dashboard-bg {
+  background: linear-gradient(135deg, #f7faff 0%, #eef4ff 50%, #e8eef7 100%);
+}
+
+/* Smooth fade animations */
+.fade-in {
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------------------------------------------------
+   SIDEBAR IMPROVEMENTS
+--------------------------------------------------- */
+.sidebar {
+  backdrop-filter: blur(12px);
+  background: rgba(15, 23, 42, 0.95); /* slate-900 */
+  border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.sidebar button {
+  transition: transform 0.25s ease, background 0.2s ease;
+}
+
+.sidebar button:hover {
+  transform: translateX(4px);
+}
+
+/* Active menu glow */
+.sidebar button.active-glow {
+  box-shadow: 0 0 12px rgba(59, 130, 246, 0.4);
+}
+
+/* Sidebar toggle button */
+.sidebar-toggle {
+  transition: transform 0.2s ease;
+}
+
+.sidebar-toggle:hover {
+  transform: scale(1.1);
+}
+
+/* ---------------------------------------------------
+   HEADER BAR
+--------------------------------------------------- */
+
+.dashboard-header {
+  backdrop-filter: blur(20px);
+  background: rgba(255, 255, 255, 0.85);
+}
+
+/* ---------------------------------------------------
+   KPI CARDS
+--------------------------------------------------- */
+
+.kpi-card {
+  border-radius: 20px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.kpi-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* KPI Icons */
+.kpi-icon {
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* ---------------------------------------------------
+   RECENT ACTIVITY
+--------------------------------------------------- */
+
+.activity-card {
+  transition: background 0.25s ease, transform 0.2s ease;
+}
+
+.activity-card:hover {
+  transform: translateX(6px);
+  background: #eef6ff !important;
+}
+
+/* ---------------------------------------------------
+   QUICK ACTION BUTTONS
+--------------------------------------------------- */
+
+.quick-btn {
+  transition: transform 0.2s ease, background 0.2s ease;
+  border-radius: 14px;
+}
+
+.quick-btn:hover {
+  transform: translateY(-4px);
+  background: rgba(59, 130, 246, 0.08);
+  border-color: rgba(59, 130, 246, 0.5);
+}
+
+/* ---------------------------------------------------
+   SYSTEM HEALTH BAR
+--------------------------------------------------- */
+
+.health-bar {
+  height: 10px;
+  border-radius: 6px;
+}
+
+.health-bar-fill {
+  border-radius: 6px;
+}
+
+/* ---------------------------------------------------
+   SCROLLBAR (Custom)
+--------------------------------------------------- */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e2e8f0; /* gray-200 */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #94a3b8; /* slate-400 */
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #64748b; /* slate-500 */
+}

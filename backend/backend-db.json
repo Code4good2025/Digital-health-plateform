@@ -1,0 +1,579 @@
+{
+  "users": [
+    {
+      "id": "admin-seed-001",
+      "phone": "+2327777777",
+      "name": "Admin User",
+      "role": "admin",
+      "email": "admin@dhp.sl",
+      "createdAt": 1764983658141
+    },
+    {
+      "id": "veNu9UU27p3OnvrN7T-DR",
+      "email": "alice@test.com",
+      "name": "Alice Patient",
+      "role": "patient",
+      "userType": "patient",
+      "createdAt": 1765019649958
+    },
+    {
+      "id": "xOWjQmUSIRkwshhB2XenW",
+      "phone": "+232786123456",
+      "name": "Hope Clinic",
+      "role": "patient",
+      "userType": "clinic",
+      "createdAt": 1765019649966
+    },
+    {
+      "id": "lpj7DNpcxhkK9WsDRLf0Z",
+      "phone": "+232786654321",
+      "name": "Bob User",
+      "role": "patient",
+      "createdAt": 1765019649971
+    },
+    {
+      "id": "7SP-wFyhsoUH9llY5riLZ",
+      "email": "kortukonneh@gmail.com",
+      "name": "Momoh Konneh",
+      "role": "patient",
+      "userType": "patient",
+      "createdAt": 1765019711504
+    },
+    {
+      "id": "axv-Vd91XUd_SSAnXt0oE",
+      "phone": "+23274321243",
+      "name": "Momoh Kortu",
+      "role": "ministry",
+      "userType": "ministry",
+      "createdAt": 1765019766617
+    },
+    {
+      "id": "PpA6DaLZS2QprjHkIssDF",
+      "phone": "074321243",
+      "name": "Momoh Konneh",
+      "role": "patient",
+      "createdAt": 1765019837870
+    },
+    {
+      "id": "kFQKvqeuo6HEOQVKdvrpp",
+      "email": "patient1765020312481@test.com",
+      "name": "Patient Dashboard Test 1765020312481",
+      "role": "patient",
+      "userType": "patient",
+      "createdAt": 1765020312488
+    },
+    {
+      "id": "OjtY9edx9gOhYyW-MVYOb",
+      "phone": "+232786199074",
+      "name": "Phone Patient 1765020312481",
+      "role": "patient",
+      "userType": "patient",
+      "createdAt": 1765020312526
+    },
+    {
+      "id": "AgTp1ahS4RAKl_QFK4_Vb",
+      "email": "momohm458@gmail.com",
+      "name": "Bockarie Juana",
+      "role": "patient",
+      "userType": "patient",
+      "createdAt": 1765023884897
+    },
+    {
+      "id": "NkSKy2FXEKXqpdILfjY2-",
+      "email": "momohkortu@gmail.com",
+      "name": "Fudia Jattu Konneh",
+      "role": "clinician",
+      "userType": "staff",
+      "createdAt": 1765023960724
+    },
+    {
+      "id": "iudlM_NoEBqfPHXh7O6pF",
+      "phone": "kortukonneh@gmail.com",
+      "name": "Momoh Konneh",
+      "role": "patient",
+      "createdAt": 1765026623978
+    },
+    {
+      "id": "KxsnHxRY2bETDzdfLWMp-",
+      "phone": "momohkortu@gmail.com",
+      "name": null,
+      "role": "patient",
+      "createdAt": 1765026805128
+    },
+    {
+      "id": "B_nRG-LVLlNrJxE7OBkH0",
+      "phone": "080298597",
+      "name": "Momoh Konneh",
+      "role": "patient",
+      "createdAt": 1765027835551
+    },
+    {
+      "id": "SsXGXwQzhastdeg1Ak-Bs",
+      "phone": "momohm458@gmail.com",
+      "name": null,
+      "role": "patient",
+      "createdAt": 1765113206940
+    },
+    {
+      "id": "NC7IO6H0zSmB4enIH8i0X",
+      "email": "kortubrima@gmail.com",
+      "name": "Bockarie Juana",
+      "role": "ministry",
+      "userType": "ministry",
+      "createdAt": 1765118491071
+    },
+    {
+      "id": "pzUbK2gUnCEdRBWncaLpI",
+      "email": "wattakortu@gmail.com",
+      "name": "Kadiatu Sesay",
+      "role": "clinic",
+      "userType": "clinic",
+      "createdAt": 1765153820397,
+      "clinicId": "xBoTbE-el5iN_HXDHZOuz"
+    },
+    {
+      "id": "RCM1rQxZZ510MJJo4wRrN",
+      "phone": "wattakortu@gmail.com",
+      "name": null,
+      "role": "patient",
+      "createdAt": 1765154368841
+    },
+    {
+      "id": "FtjPRluTfVS1PqcL8JoR8",
+      "email": "khsrn@gmail.com",
+      "name": "IBRAHIM SWALIHO LAHAI",
+      "role": "nurse",
+      "userType": "staff",
+      "createdAt": 1765157366096
+    },
+    {
+      "id": "i_Abo486zhGwu71sPOMkr",
+      "email": "john@patient.com",
+      "name": "John Patient",
+      "role": "patient",
+      "userType": "patient",
+      "createdAt": 1765157728075
+    },
+    {
+      "id": "A1wvysC7mN3kVseINhyzQ",
+      "email": "johntest123@patient.com",
+      "name": "John Patient Test",
+      "role": "patient",
+      "userType": "patient",
+      "createdAt": 1765157737158
+    },
+    {
+      "id": "mxov8K25gHLWGDplMV5bM",
+      "email": "alice@patient.com",
+      "name": "Alice Patient",
+      "role": "patient",
+      "userType": "patient",
+      "createdAt": 1765157819190
+    },
+    {
+      "id": "IFy5bsY5dNRoyHvx8TpgR",
+      "email": "admin@hopeclinic.com",
+      "name": "Dr. Ahmed",
+      "role": "admin",
+      "userType": "clinic",
+      "createdAt": 1765157819199,
+      "clinicId": "OEhIoUGuz_kMOwCXqwujy"
+    },
+    {
+      "id": "aPskiBkOaRTRFSHxKtxHa",
+      "email": "staff@ministry.gov",
+      "name": "Minister Health",
+      "role": "admin",
+      "userType": "ministry",
+      "createdAt": 1765157819205
+    },
+    {
+      "id": "y5Ld8e3AE7doeLyA1AfOb",
+      "email": "bob@test.com",
+      "name": "Bob Tester",
+      "role": "patient",
+      "userType": "patient",
+      "createdAt": 1765157819211
+    },
+    {
+      "id": "XmYg-NVomd1Te2C3C0c-C",
+      "email": "clinic@test.com",
+      "name": "Clinic Admin",
+      "role": "admin",
+      "userType": "clinic",
+      "createdAt": 1765157819222,
+      "clinicId": "fmwEh0YV0aAIHrksvARp6"
+    },
+    {
+      "id": "yutonXtQMC7N3WGsqYdbo",
+      "email": "patient@test.com",
+      "name": "Test Patient",
+      "role": "patient",
+      "userType": "patient",
+      "createdAt": 1765157950847
+    },
+    {
+      "id": "fKbxhxjSYQHe5M4z129C4",
+      "email": "admin@clinic.com",
+      "name": "Dr. Clinic Admin",
+      "role": "admin",
+      "userType": "clinic",
+      "createdAt": 1765157950856,
+      "clinicId": "0hbzXdaB6p6khWvM5jXRk"
+    },
+    {
+      "id": "VLbZi6GYtNMrgkDOadcfk",
+      "email": "official@ministry.gov",
+      "name": "Ministry Official",
+      "role": "admin",
+      "userType": "ministry",
+      "createdAt": 1765157950863
+    },
+    {
+      "id": "wfLFxubcysHu3Bf55PmuJ",
+      "email": "staff@hospital.com",
+      "name": "Dr. Staff Member",
+      "role": "doctor",
+      "userType": "staff",
+      "createdAt": 1765157950866
+    },
+    {
+      "id": "uZIOrZLFJjHbIb9p4aRQo",
+      "email": "returningpatient@test.com",
+      "name": "Returning Patient",
+      "role": "patient",
+      "userType": "patient",
+      "createdAt": 1765157950869
+    },
+    {
+      "id": "OL6VdeCY4AW62L5bLTiUs",
+      "email": "clinicadmin@returning.com",
+      "name": "Clinic Admin",
+      "role": "admin",
+      "userType": "clinic",
+      "createdAt": 1765157950874,
+      "clinicId": "hyKdweweyYqwC9wVg8Ba2"
+    },
+    {
+      "id": "H6aEEjEfvQkWEgVeFWMco",
+      "phone": "khsrn@gmail.com",
+      "name": null,
+      "role": "patient",
+      "createdAt": 1765158107834
+    },
+    {
+      "id": "dD2_zR3MqLhvQj7gLumLf",
+      "email": "patient+1765233669813@test.local",
+      "name": "Test Patient",
+      "role": "patient",
+      "userType": "patient",
+      "createdAt": 1765233669844
+    },
+    {
+      "id": "-JIfAavGxFfxXqS5kVqkb",
+      "email": "admin+1765233669852@clinic.test",
+      "name": "Dr. Clinic Admin",
+      "role": "admin",
+      "userType": "clinic",
+      "createdAt": 1765233669854,
+      "clinicId": "DcTzgVSlKkSDkUDoq5f5G"
+    },
+    {
+      "id": "Lv6H2Iuwp-xb7SAmStnKN",
+      "email": "official+1765233669857@ministry.test",
+      "name": "Ministry Official",
+      "role": "admin",
+      "userType": "ministry",
+      "createdAt": 1765233669859
+    },
+    {
+      "id": "3kIpQTo1uBaq9S7J1OVUD",
+      "email": "staff+1765233669861@hospital.test",
+      "name": "Dr. Staff Member",
+      "role": "doctor",
+      "userType": "staff",
+      "createdAt": 1765233669863
+    },
+    {
+      "id": "-m2Pzo7YoizsFWMBw4Mqz",
+      "email": "returningpatient+1765233669867@test.local",
+      "name": "Returning Patient",
+      "role": "patient",
+      "userType": "patient",
+      "createdAt": 1765233669869
+    },
+    {
+      "id": "KhlChxpYY1fBS_y-FcFDL",
+      "email": "clinicadmin+1765233669870@returning.test",
+      "name": "Clinic Admin",
+      "role": "admin",
+      "userType": "clinic",
+      "createdAt": 1765233669873
+    },
+    {
+      "id": "oftm6FNHCQceQJXVPkBMq",
+      "email": "mamiekonneh@gmail.com",
+      "name": "Abu",
+      "role": "patient",
+      "userType": "patient",
+      "createdAt": 1765297978311
+    },
+    {
+      "id": "dmz0lrU9Cn_1CEmKsFGMS",
+      "email": "john@gmail.com",
+      "name": "John",
+      "role": "doctor",
+      "userType": "doctor",
+      "createdAt": 1765298195687
+    },
+    {
+      "id": "Ns2cL8UPoWzQT4yiOa-Ki",
+      "email": "mendagra@gmail.com",
+      "name": "Ibrahim",
+      "role": "clinic",
+      "userType": "clinic",
+      "createdAt": 1765375978257,
+      "clinicId": "ZKs_dJrjIr4THvfpJgFXM"
+    },
+    {
+      "id": "sQICAFfj2DYKq76QLfitx",
+      "email": "mendagra1@gmail.com",
+      "name": "Momoh Kortu",
+      "role": "clinic",
+      "userType": "clinic",
+      "createdAt": 1765376266659,
+      "clinicId": "SZ7m6jjkMCN4at0sEFSVC"
+    },
+    {
+      "id": "IgJKvd2f1dl0g_Aq4mUNF",
+      "email": "sallubelewa@gmail.com",
+      "name": "Sallu",
+      "role": "clinic",
+      "userType": "clinic",
+      "createdAt": 1765411305571,
+      "clinicId": "HSeFxWxZlHhnDjgkzjN_Z"
+    },
+    {
+      "id": "06jN7aV3tIbLE6HmvKrXd",
+      "email": "fudia@gmail.com",
+      "name": "Fudia Jattu Konneh",
+      "role": "clinic",
+      "userType": "clinic",
+      "createdAt": 1765411886354
+    }
+  ],
+  "clinics": [
+    {
+      "id": "xBoTbE-el5iN_HXDHZOuz",
+      "adminId": "pzUbK2gUnCEdRBWncaLpI",
+      "name": "First Hospital",
+      "location": "16 Mummy Sandi Street",
+      "createdAt": 1765153820397
+    },
+    {
+      "id": "OEhIoUGuz_kMOwCXqwujy",
+      "adminId": "IFy5bsY5dNRoyHvx8TpgR",
+      "name": "Hope Clinic",
+      "location": "Freetown",
+      "createdAt": 1765157819200
+    },
+    {
+      "id": "fmwEh0YV0aAIHrksvARp6",
+      "adminId": "XmYg-NVomd1Te2C3C0c-C",
+      "name": "Clinic",
+      "location": "",
+      "createdAt": 1765157819223
+    },
+    {
+      "id": "0hbzXdaB6p6khWvM5jXRk",
+      "adminId": "fKbxhxjSYQHe5M4z129C4",
+      "name": "Test Clinic",
+      "location": "Freetown",
+      "createdAt": 1765157950856
+    },
+    {
+      "id": "hyKdweweyYqwC9wVg8Ba2",
+      "adminId": "OL6VdeCY4AW62L5bLTiUs",
+      "name": "Clinic",
+      "location": "",
+      "createdAt": 1765157950875
+    },
+    {
+      "id": "DcTzgVSlKkSDkUDoq5f5G",
+      "adminId": "-JIfAavGxFfxXqS5kVqkb",
+      "name": "Test Clinic",
+      "location": "Freetown",
+      "createdAt": 1765233669855
+    },
+    {
+      "id": "PS0WogJXWdPs9YPMGFmI9",
+      "adminId": "KhlChxpYY1fBS_y-FcFDL",
+      "name": "Clinic",
+      "location": "",
+      "createdAt": 1765233669873
+    },
+    {
+      "id": "ZKs_dJrjIr4THvfpJgFXM",
+      "adminId": "Ns2cL8UPoWzQT4yiOa-Ki",
+      "name": "First Hospital",
+      "location": "Kenema",
+      "createdAt": 1765375978259
+    },
+    {
+      "id": "SZ7m6jjkMCN4at0sEFSVC",
+      "adminId": "sQICAFfj2DYKq76QLfitx",
+      "name": "First Hospital",
+      "location": "7 kobbah street",
+      "createdAt": 1765376266660
+    },
+    {
+      "id": "HSeFxWxZlHhnDjgkzjN_Z",
+      "adminId": "IgJKvd2f1dl0g_Aq4mUNF",
+      "name": "First Hospital",
+      "location": "Kenema",
+      "createdAt": 1765411305575
+    },
+    {
+      "id": "sRpe1lTvh-lAOv5ToNpqS",
+      "adminId": "06jN7aV3tIbLE6HmvKrXd",
+      "name": "Action Clinic",
+      "location": "17 Lucia Street",
+      "createdAt": 1765411886355
+    }
+  ],
+  "clinicians": [],
+  "patients": [],
+  "otps": [
+    {
+      "id": "kIyX6EUU7IekuwCeZW2FO",
+      "email": "kortukonneh@gmail.com",
+      "code": "288789",
+      "createdAt": 1764984797359
+    },
+    {
+      "id": "JCBnKmDql-t2UTTFHpXCi",
+      "phone": "074321243",
+      "code": "376788",
+      "createdAt": 1764984881753
+    },
+    {
+      "id": "dSJiN8Iu-Nuz0JZU9Hbvn",
+      "phone": "080298597",
+      "code": "698745",
+      "createdAt": 1765011147427
+    },
+    {
+      "id": "4KjBPWpvn9ns-5S8-Da9C",
+      "phone": "074321243",
+      "code": "828972",
+      "createdAt": 1765011164112
+    },
+    {
+      "id": "rayO4Hvr2nD2_v9o-9-3y",
+      "phone": "074321243",
+      "code": "839048",
+      "createdAt": 1765012936953,
+      "expiresAt": 1765013236953
+    },
+    {
+      "id": "YGFE7z7a4qR2jX5l__zg7",
+      "email": "kortukonneh@gmail.com",
+      "code": "191529",
+      "createdAt": 1765014473585,
+      "expiresAt": 1765014773585
+    },
+    {
+      "id": "7t0-FkqFwf5Lfy7uYiAFD",
+      "email": "email@example.com",
+      "code": "212089",
+      "createdAt": 1765014539512,
+      "expiresAt": 1765014839512
+    },
+    {
+      "id": "WJwL1EbplAZVOXsWa4NJN",
+      "email": "kortukonneh@gmail.com",
+      "code": "555330",
+      "createdAt": 1765015264273,
+      "expiresAt": 1765015564273
+    },
+    {
+      "id": "1FXExHm3n66BHc_IEKy_N",
+      "phone": "074321243",
+      "code": "843691",
+      "createdAt": 1765015811237,
+      "expiresAt": 1765016111237
+    },
+    {
+      "id": "1uNvjTifrIGDETLhSEZEd",
+      "phone": "074321243",
+      "code": "992161",
+      "createdAt": 1765016174575,
+      "expiresAt": 1765016474575
+    },
+    {
+      "id": "lpyJWd8wZUClQcEFVqOzX",
+      "email": "devtest@example.com",
+      "code": "997493",
+      "createdAt": 1765017010862,
+      "expiresAt": 1765017310862
+    },
+    {
+      "id": "RaeM39urdD4LX5o-Iscym",
+      "phone": "+232786000000",
+      "code": "334148",
+      "createdAt": 1765017044997,
+      "expiresAt": 1765017344997
+    },
+    {
+      "id": "Pus3joTnnE5FlgU-a5IMR",
+      "phone": "074321243",
+      "hashedCode": "$2a$10$5b1WDZm3R8eyz.cPPnPe3uVrUBMUgAP4568RPBo9/8kA0ZwpR4iNS",
+      "createdAt": 1765022662005,
+      "expiresAt": 1765022961885
+    },
+    {
+      "id": "TDce3i9CacFFHjGm6HPmX",
+      "phone": "074321243",
+      "hashedCode": "$2a$10$L3ensT5EJQ3mb6KJ.myk/egzrfjGbPmVw7JPXD2w.0BXOZjYFVXA6",
+      "createdAt": 1765022690255,
+      "expiresAt": 1765022990164
+    }
+  ],
+  "appointments": [],
+  "patientRecords": [],
+  "batches": [],
+  "teleConsultations": [],
+  "logs": [
+    {
+      "id": "-9qgEyTnrPXhFe_G7wqWO",
+      "type": "patient.update",
+      "at": 1765150331383,
+      "patientId": "B_nRG-LVLlNrJxE7OBkH0"
+    },
+    {
+      "id": "xItTMna0wwk8t0LtqQX9j",
+      "type": "patient.update",
+      "at": 1765150369381,
+      "patientId": "B_nRG-LVLlNrJxE7OBkH0"
+    }
+  ],
+  "doctors": [],
+  "clinic_admins": [],
+  "pharmacists": [],
+  "medicines": [],
+  "pharmacy_inventory": [],
+  "prescriptions": [],
+  "lab_technicians": [],
+  "lab_tests": [],
+  "lab_results": [],
+  "consultations": [],
+  "medical_history": [],
+  "transactions": [],
+  "invoices": [],
+  "ministry_reports": [],
+  "disease_tracking": [],
+  "clinic_performance": [],
+  "audit_logs": [],
+  "system_settings": [],
+  "notifications": []
+}

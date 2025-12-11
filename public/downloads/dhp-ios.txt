@@ -1,0 +1,6 @@
+iOS Installation & TestFlight
+
+1) This is a placeholder instruction file.
+2) To distribute on iOS use App Store Connect + TestFlight or an MDM solution.
+3) For testing, upload an IPA to TestFlight and invite testers.
+4) Replace this placeholder with an IPA or App Store link in production.

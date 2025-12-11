@@ -1,0 +1,6 @@
+{
+  "watch": ["index.js", "routes", "utils"],
+  "ext": "js",
+  "ignore": ["*.json", "*.md", "*.log", "backend-db.json"],
+  "delay": 500
+}

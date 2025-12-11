@@ -1,0 +1,3 @@
+# Ignore backend server files from frontend linting
+backend/
+backend/**

@@ -1,0 +1,416 @@
+<svg viewBox="0 0 1600 1200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .section-title { font-size: 20px; font-weight: bold; fill: #1E3A8A; }
+      .user-type { font-size: 16px; font-weight: 600; fill: white; }
+      .action-text { font-size: 13px; fill: #333; text-anchor: middle; }
+      .flow-arrow { stroke: #0D9488; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+      .user-box { fill: #e8f4f8; stroke: #0D9488; stroke-width: 2; }
+      .action-box { fill: #fef3c7; stroke: #f59e0b; stroke-width: 2; }
+      .decision-box { fill: #dbeafe; stroke: #3b82f6; stroke-width: 2; }
+      .database-box { fill: #e0e7ff; stroke: #6366f1; stroke-width: 2; }
+    </style>
+    
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#0D9488" />
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="800" y="40" class="section-title" text-anchor="middle" font-size="28">Digital Health Platform - User Flow Diagram</text>
+
+  <!-- ========== PATIENT FLOW ========== -->
+  <g id="patient-flow">
+    <!-- Section label -->
+    <text x="80" y="100" class="section-title">PATIENT JOURNEY</text>
+
+    <!-- 1. Patient Registration -->
+    <rect x="20" y="130" width="120" height="60" rx="8" class="user-box" />
+    <text x="80" y="155" class="user-type" text-anchor="middle">👤 Patient</text>
+    <text x="80" y="175" class="action-text" text-anchor="middle">Registration</text>
+
+    <!-- Arrow -->
+    <path d="M 140 160 L 200 160" class="flow-arrow" />
+
+    <!-- 2. Login -->
+    <rect x="200" y="130" width="120" height="60" rx="8" class="action-box" />
+    <text x="260" y="155" class="action-text" text-anchor="middle">Sign In</text>
+    <text x="260" y="175" class="action-text" text-anchor="middle">Email & Password</text>
+
+    <!-- Arrow -->
+    <path d="M 320 160 L 380 160" class="flow-arrow" />
+
+    <!-- 3. Dashboard -->
+    <rect x="380" y="130" width="120" height="60" rx="8" class="decision-box" />
+    <text x="440" y="160" class="action-text" text-anchor="middle">Patient</text>
+    <text x="440" y="180" class="action-text" text-anchor="middle">Dashboard</text>
+
+    <!-- Patient actions (branching) -->
+    <!-- Book Appointment -->
+    <rect x="20" y="240" width="100" height="50" rx="6" class="action-box" />
+    <text x="70" y="265" class="action-text" text-anchor="middle">📅 Book</text>
+    <text x="70" y="280" class="action-text" text-anchor="middle">Appointment</text>
+
+    <!-- View Records -->
+    <rect x="130" y="240" width="100" height="50" rx="6" class="action-box" />
+    <text x="180" y="265" class="action-text" text-anchor="middle">📋 View Medical</text>
+    <text x="180" y="280" class="action-text" text-anchor="middle">Records</text>
+
+    <!-- Telemedicine -->
+    <rect x="240" y="240" width="100" height="50" rx="6" class="action-box" />
+    <text x="290" y="265" class="action-text" text-anchor="middle">📞 Telemedicine</text>
+    <text x="290" y="280" class="action-text" text-anchor="middle">Consultation</text>
+
+    <!-- View Prescriptions -->
+    <rect x="350" y="240" width="100" height="50" rx="6" class="action-box" />
+    <text x="400" y="265" class="action-text" text-anchor="middle">💊 View</text>
+    <text x="400" y="280" class="action-text" text-anchor="middle">Prescriptions</text>
+
+    <!-- Arrows from dashboard to actions -->
+    <path d="M 440 190 L 70 240" class="flow-arrow" />
+    <path d="M 440 190 L 180 240" class="flow-arrow" />
+    <path d="M 440 190 L 290 240" class="flow-arrow" />
+    <path d="M 440 190 L 400 240" class="flow-arrow" />
+
+    <!-- Connect to shared components -->
+    <path d="M 70 290 L 70 340" class="flow-arrow" />
+    <path d="M 180 290 L 180 340" class="flow-arrow" />
+    <path d="M 290 290 L 290 340" class="flow-arrow" />
+    <path d="M 400 290 L 400 340" class="flow-arrow" />
+  </g>
+
+  <!-- ========== DOCTOR FLOW ========== -->
+  <g id="doctor-flow">
+    <!-- Section label -->
+    <text x="620" y="100" class="section-title">DOCTOR WORKFLOW</text>
+
+    <!-- 1. Doctor Login -->
+    <rect x="560" y="130" width="120" height="60" rx="8" class="user-box" />
+    <text x="620" y="160" class="user-type" text-anchor="middle">👨‍⚕️ Doctor</text>
+    <text x="620" y="180" class="action-text" text-anchor="middle">Login</text>
+
+    <!-- Arrow -->
+    <path d="M 680 160 L 740 160" class="flow-arrow" />
+
+    <!-- 2. Doctor Dashboard -->
+    <rect x="740" y="130" width="120" height="60" rx="8" class="decision-box" />
+    <text x="800" y="160" class="action-text" text-anchor="middle">Doctor</text>
+    <text x="800" y="180" class="action-text" text-anchor="middle">Dashboard</text>
+
+    <!-- Doctor actions -->
+    <!-- View Patients -->
+    <rect x="560" y="240" width="100" height="50" rx="6" class="action-box" />
+    <text x="610" y="265" class="action-text" text-anchor="middle">👥 View</text>
+    <text x="610" y="280" class="action-text" text-anchor="middle">Patients</text>
+
+    <!-- Medical Notes -->
+    <rect x="670" y="240" width="100" height="50" rx="6" class="action-box" />
+    <text x="720" y="265" class="action-text" text-anchor="middle">📝 Update</text>
+    <text x="720" y="280" class="action-text" text-anchor="middle">Medical Notes</text>
+
+    <!-- Prescriptions -->
+    <rect x="780" y="240" width="100" height="50" rx="6" class="action-box" />
+    <text x="830" y="265" class="action-text" text-anchor="middle">💊 Issue</text>
+    <text x="830" y="280" class="action-text" text-anchor="middle">Prescriptions</text>
+
+    <!-- Telemedicine -->
+    <rect x="890" y="240" width="100" height="50" rx="6" class="action-box" />
+    <text x="940" y="265" class="action-text" text-anchor="middle">📞 Video</text>
+    <text x="940" y="280" class="action-text" text-anchor="middle">Consultation</text>
+
+    <!-- Arrows from dashboard to actions -->
+    <path d="M 800 190 L 610 240" class="flow-arrow" />
+    <path d="M 800 190 L 720 240" class="flow-arrow" />
+    <path d="M 800 190 L 830 240" class="flow-arrow" />
+    <path d="M 800 190 L 940 240" class="flow-arrow" />
+
+    <!-- Connect to shared components -->
+    <path d="M 610 290 L 610 340" class="flow-arrow" />
+    <path d="M 720 290 L 720 340" class="flow-arrow" />
+    <path d="M 830 290 L 830 340" class="flow-arrow" />
+  </g>
+
+  <!-- ========== PHARMACIST FLOW ========== -->
+  <g id="pharmacist-flow">
+    <!-- Section label -->
+    <text x="1160" y="100" class="section-title">PHARMACIST OPERATIONS</text>
+
+    <!-- 1. Pharmacist Login -->
+    <rect x="1100" y="130" width="120" height="60" rx="8" class="user-box" />
+    <text x="1160" y="160" class="user-type" text-anchor="middle">💊 Pharmacist</text>
+    <text x="1160" y="180" class="action-text" text-anchor="middle">Login</text>
+
+    <!-- Arrow -->
+    <path d="M 1220 160 L 1280 160" class="flow-arrow" />
+
+    <!-- 2. Pharmacy Dashboard -->
+    <rect x="1280" y="130" width="120" height="60" rx="8" class="decision-box" />
+    <text x="1340" y="160" class="action-text" text-anchor="middle">Pharmacy</text>
+    <text x="1340" y="180" class="action-text" text-anchor="middle">Dashboard</text>
+
+    <!-- Pharmacist actions -->
+    <!-- Prescriptions -->
+    <rect x="1100" y="240" width="100" height="50" rx="6" class="action-box" />
+    <text x="1150" y="265" class="action-text" text-anchor="middle">📋 View</text>
+    <text x="1150" y="280" class="action-text" text-anchor="middle">Prescriptions</text>
+
+    <!-- Verify QR -->
+    <rect x="1210" y="240" width="100" height="50" rx="6" class="action-box" />
+    <text x="1260" y="265" class="action-text" text-anchor="middle">🔍 Verify</text>
+    <text x="1260" y="280" class="action-text" text-anchor="middle">Drug QR</text>
+
+    <!-- Inventory -->
+    <rect x="1320" y="240" width="100" height="50" rx="6" class="action-box" />
+    <text x="1370" y="265" class="action-text" text-anchor="middle">📦 Manage</text>
+    <text x="1370" y="280" class="action-text" text-anchor="middle">Inventory</text>
+
+    <!-- Arrows from dashboard to actions -->
+    <path d="M 1340 190 L 1150 240" class="flow-arrow" />
+    <path d="M 1340 190 L 1260 240" class="flow-arrow" />
+    <path d="M 1340 190 L 1370 240" class="flow-arrow" />
+
+    <!-- Connect to shared components -->
+    <path d="M 1150 290 L 1150 340" class="flow-arrow" />
+    <path d="M 1260 290 L 1260 340" class="flow-arrow" />
+  </g>
+
+  <!-- ========== LAB TECHNICIAN FLOW ========== -->
+  <g id="labtech-flow">
+    <!-- Section label -->
+    <text x="80" y="400" class="section-title">LAB TECHNICIAN WORKFLOW</text>
+
+    <!-- 1. Lab Tech Login -->
+    <rect x="20" y="430" width="120" height="60" rx="8" class="user-box" />
+    <text x="80" y="460" class="user-type" text-anchor="middle">🧬 Lab Tech</text>
+    <text x="80" y="480" class="action-text" text-anchor="middle">Login</text>
+
+    <!-- Arrow -->
+    <path d="M 140 460 L 200 460" class="flow-arrow" />
+
+    <!-- 2. Lab Dashboard -->
+    <rect x="200" y="430" width="120" height="60" rx="8" class="decision-box" />
+    <text x="260" y="460" class="action-text" text-anchor="middle">Lab Tech</text>
+    <text x="260" y="480" class="action-text" text-anchor="middle">Dashboard</text>
+
+    <!-- Lab Tech actions -->
+    <!-- Test Orders -->
+    <rect x="20" y="540" width="100" height="50" rx="6" class="action-box" />
+    <text x="70" y="565" class="action-text" text-anchor="middle">📋 View</text>
+    <text x="70" y="580" class="action-text" text-anchor="middle">Test Orders</text>
+
+    <!-- Record Results -->
+    <rect x="130" y="540" width="100" height="50" rx="6" class="action-box" />
+    <text x="180" y="565" class="action-text" text-anchor="middle">✏️ Record</text>
+    <text x="180" y="580" class="action-text" text-anchor="middle">Lab Results</text>
+
+    <!-- Upload Files -->
+    <rect x="240" y="540" width="100" height="50" rx="6" class="action-box" />
+    <text x="290" y="565" class="action-text" text-anchor="middle">📤 Upload</text>
+    <text x="290" y="580" class="action-text" text-anchor="middle">Test Files</text>
+
+    <!-- Arrows from dashboard to actions -->
+    <path d="M 260 490 L 70 540" class="flow-arrow" />
+    <path d="M 260 490 L 180 540" class="flow-arrow" />
+    <path d="M 260 490 L 290 540" class="flow-arrow" />
+
+    <!-- Connect to shared components -->
+    <path d="M 70 590 L 70 640" class="flow-arrow" />
+    <path d="M 180 590 L 180 640" class="flow-arrow" />
+  </g>
+
+  <!-- ========== CLINIC ADMIN FLOW ========== -->
+  <g id="clinic-admin-flow">
+    <!-- Section label -->
+    <text x="620" y="400" class="section-title">CLINIC ADMIN MANAGEMENT</text>
+
+    <!-- 1. Clinic Admin Login -->
+    <rect x="560" y="430" width="120" height="60" rx="8" class="user-box" />
+    <text x="620" y="460" class="user-type" text-anchor="middle">🏥 Clinic Admin</text>
+    <text x="620" y="480" class="action-text" text-anchor="middle">Login</text>
+
+    <!-- Arrow -->
+    <path d="M 680 460 L 740 460" class="flow-arrow" />
+
+    <!-- 2. Admin Dashboard -->
+    <rect x="740" y="430" width="120" height="60" rx="8" class="decision-box" />
+    <text x="800" y="460" class="action-text" text-anchor="middle">Admin</text>
+    <text x="800" y="480" class="action-text" text-anchor="middle">Dashboard</text>
+
+    <!-- Admin actions -->
+    <!-- Manage Patients -->
+    <rect x="560" y="540" width="100" height="50" rx="6" class="action-box" />
+    <text x="610" y="565" class="action-text" text-anchor="middle">👥 Manage</text>
+    <text x="610" y="580" class="action-text" text-anchor="middle">Patients</text>
+
+    <!-- Manage Doctors -->
+    <rect x="670" y="540" width="100" height="50" rx="6" class="action-box" />
+    <text x="720" y="565" class="action-text" text-anchor="middle">👨‍⚕️ Manage</text>
+    <text x="720" y="580" class="action-text" text-anchor="middle">Doctors</text>
+
+    <!-- Schedules -->
+    <rect x="780" y="540" width="100" height="50" rx="6" class="action-box" />
+    <text x="830" y="565" class="action-text" text-anchor="middle">📅 Manage</text>
+    <text x="830" y="580" class="action-text" text-anchor="middle">Schedules</text>
+
+    <!-- Analytics -->
+    <rect x="890" y="540" width="100" height="50" rx="6" class="action-box" />
+    <text x="940" y="565" class="action-text" text-anchor="middle">📊 View</text>
+    <text x="940" y="580" class="action-text" text-anchor="middle">Analytics</text>
+
+    <!-- Arrows from dashboard to actions -->
+    <path d="M 800 490 L 610 540" class="flow-arrow" />
+    <path d="M 800 490 L 720 540" class="flow-arrow" />
+    <path d="M 800 490 L 830 540" class="flow-arrow" />
+    <path d="M 800 490 L 940 540" class="flow-arrow" />
+
+    <!-- Connect to shared components -->
+    <path d="M 610 590 L 610 640" class="flow-arrow" />
+    <path d="M 720 590 L 720 640" class="flow-arrow" />
+  </g>
+
+  <!-- ========== MINISTRY FLOW ========== -->
+  <g id="ministry-flow">
+    <!-- Section label -->
+    <text x="1160" y="400" class="section-title">MINISTRY ANALYTICS</text>
+
+    <!-- 1. Ministry Login -->
+    <rect x="1100" y="430" width="120" height="60" rx="8" class="user-box" />
+    <text x="1160" y="460" class="user-type" text-anchor="middle">🏛️ Ministry</text>
+    <text x="1160" y="480" class="action-text" text-anchor="middle">Login</text>
+
+    <!-- Arrow -->
+    <path d="M 1220 460 L 1280 460" class="flow-arrow" />
+
+    <!-- 2. Ministry Dashboard -->
+    <rect x="1280" y="430" width="120" height="60" rx="8" class="decision-box" />
+    <text x="1340" y="460" class="action-text" text-anchor="middle">Ministry</text>
+    <text x="1340" y="480" class="action-text" text-anchor="middle">Dashboard</text>
+
+    <!-- Ministry actions -->
+    <!-- National Analytics -->
+    <rect x="1100" y="540" width="100" height="50" rx="6" class="action-box" />
+    <text x="1150" y="565" class="action-text" text-anchor="middle">📊 National</text>
+    <text x="1150" y="580" class="action-text" text-anchor="middle">Analytics</text>
+
+    <!-- Disease Trends -->
+    <rect x="1210" y="540" width="100" height="50" rx="6" class="action-box" />
+    <text x="1260" y="565" class="action-text" text-anchor="middle">📈 Disease</text>
+    <text x="1260" y="580" class="action-text" text-anchor="middle">Trends</text>
+
+    <!-- Outbreak Alerts -->
+    <rect x="1320" y="540" width="100" height="50" rx="6" class="action-box" />
+    <text x="1370" y="565" class="action-text" text-anchor="middle">⚠️ Outbreak</text>
+    <text x="1370" y="580" class="action-text" text-anchor="middle">Alerts</text>
+
+    <!-- Arrows from dashboard to actions -->
+    <path d="M 1340 490 L 1150 540" class="flow-arrow" />
+    <path d="M 1340 490 L 1260 540" class="flow-arrow" />
+    <path d="M 1340 490 L 1370 540" class="flow-arrow" />
+
+    <!-- Connect to shared components -->
+    <path d="M 1150 590 L 1150 640" class="flow-arrow" />
+  </g>
+
+  <!-- ========== SUPER ADMIN FLOW ========== -->
+  <g id="super-admin-flow">
+    <!-- Section label -->
+    <text x="80" y="750" class="section-title">SUPER ADMIN MANAGEMENT</text>
+
+    <!-- 1. Super Admin Login -->
+    <rect x="20" y="780" width="120" height="60" rx="8" class="user-box" />
+    <text x="80" y="810" class="user-type" text-anchor="middle">🔐 Super Admin</text>
+    <text x="80" y="830" class="action-text" text-anchor="middle">Login</text>
+
+    <!-- Arrow -->
+    <path d="M 140 810 L 200 810" class="flow-arrow" />
+
+    <!-- 2. Super Admin Dashboard -->
+    <rect x="200" y="780" width="120" height="60" rx="8" class="decision-box" />
+    <text x="260" y="810" class="action-text" text-anchor="middle">Super Admin</text>
+    <text x="260" y="830" class="action-text" text-anchor="middle">Dashboard</text>
+
+    <!-- Super Admin actions -->
+    <!-- Manage Clinics -->
+    <rect x="20" y="890" width="100" height="50" rx="6" class="action-box" />
+    <text x="70" y="915" class="action-text" text-anchor="middle">🏥 Manage</text>
+    <text x="70" y="930" class="action-text" text-anchor="middle">Clinics</text>
+
+    <!-- Manage Users -->
+    <rect x="130" y="890" width="100" height="50" rx="6" class="action-box" />
+    <text x="180" y="915" class="action-text" text-anchor="middle">👥 Manage</text>
+    <text x="180" y="930" class="action-text" text-anchor="middle">Users</text>
+
+    <!-- Permissions -->
+    <rect x="240" y="890" width="100" height="50" rx="6" class="action-box" />
+    <text x="290" y="915" class="action-text" text-anchor="middle">🔑 Roles &</text>
+    <text x="290" y="930" class="action-text" text-anchor="middle">Permissions</text>
+
+    <!-- Audit Logs -->
+    <rect x="350" y="890" width="100" height="50" rx="6" class="action-box" />
+    <text x="400" y="915" class="action-text" text-anchor="middle">📋 Audit</text>
+    <text x="400" y="930" class="action-text" text-anchor="middle">Logs</text>
+
+    <!-- Arrows from dashboard to actions -->
+    <path d="M 260 840 L 70 890" class="flow-arrow" />
+    <path d="M 260 840 L 180 890" class="flow-arrow" />
+    <path d="M 260 840 L 290 890" class="flow-arrow" />
+    <path d="M 260 840 L 400 890" class="flow-arrow" />
+  </g>
+
+  <!-- ========== SHARED COMPONENTS ========== -->
+  <g id="shared-components">
+    <!-- Section label -->
+    <text x="800" y="750" class="section-title">SHARED PLATFORM COMPONENTS</text>
+
+    <!-- Central Database -->
+    <rect x="680" y="800" width="240" height="60" rx="8" class="database-box" />
+    <text x="800" y="825" class="action-text" text-anchor="middle">🗄️ Central Database</text>
+    <text x="800" y="845" class="action-text" text-anchor="middle">(Patients, Doctors, Appointments, Medical Records)</text>
+
+    <!-- All flows connect to database -->
+    <path d="M 70 640 L 700 800" class="flow-arrow" stroke-dasharray="5,5" />
+    <path d="M 180 640 L 750 800" class="flow-arrow" stroke-dasharray="5,5" />
+    <path d="M 290 640 L 800 800" class="flow-arrow" stroke-dasharray="5,5" />
+    <path d="M 610 640 L 750 800" class="flow-arrow" stroke-dasharray="5,5" />
+    <path d="M 720 640 L 800 800" class="flow-arrow" stroke-dasharray="5,5" />
+    <path d="M 830 640 L 850 800" class="flow-arrow" stroke-dasharray="5,5" />
+    <path d="M 1150 640 L 850 800" class="flow-arrow" stroke-dasharray="5,5" />
+
+    <!-- Notification System -->
+    <rect x="960" y="800" width="150" height="60" rx="8" class="database-box" />
+    <text x="1035" y="825" class="action-text" text-anchor="middle">🔔 Notifications</text>
+    <text x="1035" y="845" class="action-text" text-anchor="middle">(SMS, Email, Push)</text>
+
+    <!-- Security Layer -->
+    <rect x="1150" y="800" width="150" height="60" rx="8" class="database-box" />
+    <text x="1225" y="825" class="action-text" text-anchor="middle">🔐 Security</text>
+    <text x="1225" y="845" class="action-text" text-anchor="middle">(JWT, RBAC, Encryption)</text>
+
+    <!-- Connection arrows -->
+    <path d="M 920 830 L 960 830" class="flow-arrow" />
+    <path d="M 1110 830 L 1150 830" class="flow-arrow" />
+  </g>
+
+  <!-- Legend -->
+  <g id="legend" transform="translate(50, 1000)">
+    <text x="0" y="0" class="section-title">Legend:</text>
+    
+    <rect x="0" y="15" width="30" height="30" rx="4" class="user-box" />
+    <text x="45" y="35" font-size="12">User Role</text>
+
+    <rect x="200" y="15" width="30" height="30" rx="4" class="action-box" />
+    <text x="245" y="35" font-size="12">Action/Process</text>
+
+    <rect x="450" y="15" width="30" height="30" rx="4" class="decision-box" />
+    <text x="495" y="35" font-size="12">Dashboard/Control Point</text>
+
+    <rect x="750" y="15" width="30" height="30" rx="4" class="database-box" />
+    <text x="795" y="35" font-size="12">Database/Shared Resource</text>
+
+    <line x1="1050" y1="30" x2="1100" y2="30" class="flow-arrow" />
+    <text x="1115" y="35" font-size="12">Data Flow</text>
+
+    <line x1="1350" y1="30" x2="1400" y2="30" class="flow-arrow" stroke-dasharray="5,5" />
+    <text x="1415" y="35" font-size="12">System Connection</text>
+  </g>
+</svg>

@@ -1,0 +1,483 @@
+/* Register Page Styles - Modern Design */
+
+.register-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  overflow: hidden;
+  padding: 40px;
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #00a86b 100%);
+}
+
+.register-bg-decoration {
+  position: absolute;
+  top: -50%;
+  right: -10%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Main Content Container */
+.register-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  max-width: 1400px;
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+/* Register Card */
+.register-card {
+  background: white;
+  width: 100%;
+  max-width: 500px;
+  padding: 48px 40px;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+  position: relative;
+  z-index: 1;
+}
+
+/* Header */
+.register-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.register-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1e3c72;
+  margin-bottom: 8px;
+  margin-top: 0;
+}
+
+.register-subtitle {
+  font-size: 14px;
+  color: #666;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  margin: 0;
+}
+
+/* Alerts */
+.alert {
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  animation: slideInAlert 0.3s ease-out;
+}
+
+@keyframes slideInAlert {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.alert-error {
+  background: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+}
+
+.alert-success {
+  background: #dcfce7;
+  color: #166534;
+  border: 1px solid #86efac;
+}
+
+.alert-icon {
+  font-size: 18px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.alert-content {
+  font-size: 14px;
+  line-height: 1.5;
+  flex: 1;
+}
+
+/* Step Label */
+.step-label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e3c72;
+  text-align: center;
+  margin-bottom: 20px;
+  margin-top: 0;
+}
+
+/* User Type Selection */
+.user-type-selection {
+  animation: fadeInRegister 0.3s ease-in-out;
+}
+
+@keyframes fadeInRegister {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.selection-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e3c72;
+  text-align: center;
+  margin-bottom: 20px;
+  margin-top: 0;
+}
+
+.user-type-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 18px;
+  margin-bottom: 24px;
+  margin-top: 16px;
+}
+
+.user-type-card {
+  border: 2px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 24px 16px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+  font-family: inherit;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  text-decoration: none;
+  color: inherit;
+  min-height: 200px;
+}
+
+.user-type-card:hover {
+  border-color: #2a5298;
+  box-shadow: 0 8px 20px rgba(42, 82, 152, 0.15);
+  transform: translateY(-4px);
+  background: #f8fafc;
+}
+
+.type-icon {
+  font-size: 48px;
+  display: inline-block;
+}
+
+.user-type-card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+  color: #1e3c72;
+}
+
+.user-type-card p {
+  font-size: 12px;
+  color: #666;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Form Section */
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  animation: fadeInRegister 0.3s ease-in-out;
+}
+
+.form-section-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.back-btn {
+  background: transparent;
+  border: none;
+  color: #2a5298;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.back-btn:hover {
+  background: #f3f4f6;
+  color: #1e3c72;
+}
+
+.form-section-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e3c72;
+  margin: 0;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.section-icon {
+  font-size: 20px;
+}
+
+/* Form Groups */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1e3c72;
+  margin-bottom: 8px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  transition: all 0.3s ease;
+  background-color: #f8fafc;
+  box-sizing: border-box;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #2a5298;
+  background-color: white;
+  box-shadow: 0 0 0 3px rgba(42, 82, 152, 0.1);
+}
+
+.form-input:disabled {
+  background-color: #f1f5f9;
+  color: #94a3b8;
+  cursor: not-allowed;
+}
+
+select.form-input {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%232a5298' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 36px;
+}
+
+/* Buttons */
+.btn-register {
+  padding: 12px 20px;
+  background: linear-gradient(135deg, #2a5298 0%, #1e3c72 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 12px;
+  width: 100%;
+}
+
+.btn-register:hover:not(:disabled) {
+  background: linear-gradient(135deg, #3a62a8 0%, #2e4c82 100%);
+  box-shadow: 0 10px 24px rgba(42, 82, 152, 0.4);
+  transform: translateY(-2px);
+}
+
+.btn-register:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Register Footer */
+.register-footer {
+  text-align: center;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.register-footer p {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+.login-link {
+  color: #2a5298;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.login-link:hover {
+  text-decoration: underline;
+}
+
+/* Info Panel */
+.register-info-panel {
+  background: rgba(255, 255, 255, 0.95);
+  width: 100%;
+  max-width: 380px;
+  padding: 36px;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+  position: relative;
+  z-index: 1;
+}
+
+.register-info-panel h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1e3c72;
+  margin-bottom: 20px;
+  margin-top: 0;
+}
+
+.info-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.info-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  font-size: 14px;
+  color: #333;
+  line-height: 1.5;
+}
+
+.info-icon {
+  font-size: 16px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.info-footer {
+  font-size: 12px;
+  color: #666;
+  margin: 0;
+  padding-top: 16px;
+  border-top: 1px solid #e5e7eb;
+  line-height: 1.5;
+  font-style: italic;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .register-content {
+    gap: 40px;
+  }
+
+  .register-info-panel {
+    max-width: 340px;
+    padding: 28px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .register-content {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .register-info-panel {
+    display: none;
+  }
+
+  .register-card {
+    max-width: 520px;
+  }
+}
+
+@media (max-width: 600px) {
+  .register-container {
+    padding: 16px;
+  }
+
+  .register-card {
+    max-width: 100%;
+    padding: 32px 24px;
+  }
+
+  .register-title {
+    font-size: 24px;
+  }
+
+  .register-subtitle {
+    font-size: 13px;
+  }
+
+  .user-type-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+  }
+
+  .user-type-card {
+    min-height: 160px;
+    padding: 16px 12px;
+  }
+
+  .type-icon {
+    font-size: 36px;
+  }
+
+  .user-type-card h3 {
+    font-size: 14px;
+  }
+
+  .user-type-card p {
+    font-size: 11px;
+  }
+
+  .form-input {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  .btn-register {
+    padding: 11px 16px;
+    font-size: 14px;
+  }
+}

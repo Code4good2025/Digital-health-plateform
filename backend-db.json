@@ -1,0 +1,66 @@
+{
+  "users": [
+    {
+      "id": "DL7kzvjQI2zcZwO53nZHo",
+      "phone": "+23270000000",
+      "name": "Test User",
+      "role": "patient",
+      "createdAt": 1764981385426
+    }
+  ],
+  "otps": [
+    {
+      "id": "kAmNRB7GE8I2d1KKVPKlF",
+      "phone": "+23270000000",
+      "code": "523263",
+      "createdAt": 1764981358932
+    },
+    {
+      "id": "6jNSUd2aKN7AUTbAb8Uop",
+      "phone": "+2327777778",
+      "code": "538618",
+      "createdAt": 1764983621544
+    },
+    {
+      "id": "slGqRHp0Jvrll1C3n8iJA",
+      "phone": "+232-test",
+      "code": "278655",
+      "createdAt": 1764983628736
+    }
+  ],
+  "patients": [
+    {
+      "id": "QcALNLKKHicVCypOLNawT",
+      "createdAt": 1764981398531,
+      "name": "Alice",
+      "phone": "+232701111111"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "RtcgDn__RTYzzJSuzdNct",
+      "patientId": "QcALNLKKHicVCypOLNawT",
+      "clinicId": null,
+      "time": "2025-12-10T09:00:00Z",
+      "reason": null,
+      "status": "booked",
+      "createdAt": 1764981414039
+    }
+  ],
+  "drugs": [],
+  "batches": [],
+  "logs": [
+    {
+      "id": "9QFt-sG262Io4E7cFPUO-",
+      "type": "patient.create",
+      "at": 1764981398531,
+      "patientId": "QcALNLKKHicVCypOLNawT"
+    },
+    {
+      "id": "vvWCkb_tWWBCFAPo07SJM",
+      "type": "appointment.create",
+      "at": 1764981414040,
+      "appointmentId": "RtcgDn__RTYzzJSuzdNct"
+    }
+  ]
+}
